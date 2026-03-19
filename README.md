@@ -45,3 +45,9 @@ The system consists of:
 - Deploy the web application  
 
 ## Project Structure (Planned)
+
+## Author
+Kelvin Murithi  
+
+## Notes
+This project is under active development and will be updated regularly with new features and improvements.
